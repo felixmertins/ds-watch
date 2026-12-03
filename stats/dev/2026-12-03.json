@@ -1,0 +1,40 @@
+{
+  "algorithms": {
+    "1": 14,
+    "10": 45,
+    "12": 4,
+    "13": 59038,
+    "14": 164,
+    "15": 1279,
+    "16": 5,
+    "2": 1,
+    "3": 4,
+    "5": 4,
+    "7": 95,
+    "8": 55711
+  },
+  "baseline": false,
+  "date": "2026-12-03",
+  "digest_types": {
+    "1": 480,
+    "2": 114794,
+    "4": 1090
+  },
+  "ds_domains": 114324,
+  "ds_rrs": 116364,
+  "events": {
+    "ds_added": 0,
+    "ds_changed": 0,
+    "ds_removed": 0
+  },
+  "gap_days": 1,
+  "malformed": 0,
+  "prev_stats": {
+    "file": "dev/2026-12-02.json",
+    "sha256": "a58803bc197f03a87b13b3e45c5dc7d6faa00eb289c23f2814fd927137ee0328"
+  },
+  "soa_serial": "2026120209",
+  "tld": "dev",
+  "v": 1,
+  "zone_lines": 4087946
+}
