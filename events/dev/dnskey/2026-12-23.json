@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-23",
+  "dnskey": [
+    "256 3 8 AwEAAZrhXiVUoWO2orSSjPQQKE0jZiTZTnELV/ObhXAabTjSr69opAfm/c6qKPwNMemVgaqWlXE7m04MqyYVLMvBqWSFpUdL9TbdLUmYB6rWNZv8iNRtsbcEWOKLHZp8JeJPy/v7exzdV3ao4qKNKePtSQv+3rXnraUblpfhwNaAJT11",
+    "257 3 8 AwEAAYtM84o4wEWfgE0ywuvg89cB3uHoH705EtMkp4Xp32KSJNVPwQ9YNYc4TXoNd++9maW1QNu6n7zcpxRRPstCVGqEFsNVeJBurJGytLctzCK1MwiDAgq+t50h0FSpIw8kzroueTNWRKqQRXwp2CUjQMPvw/BWFgCXJVrbiypFXjWrRCKZJC8peLkRDhfEIxUc5iu4ar8eQnEjZeH8uvr2OcUfaz07BT9+7DnkAqpsg9ozccR4OQWmqmsd0w1O3Sjc3XkkLlmDMCLszwqkbPinzwSKwsDlk8SPNb79B7lcrTd0x3ja4hk403dgHpq1LpUOId21TNRHmKxJLZ7lTaIfya8="
+  ],
+  "rrsig": [
+    "DNSKEY 8 1 300 20270108223415 20261217223415 60074 dev. eLrReA6bxPvMR0/hMIWPFLwXyCcyh+DlDp/aAzCW3cGX/SCNJZgfybQVs4cPF35qrxmYqZK8MxypHRu7awc+6HHi8up39nfV3wt7jGsa+coeKqf+FxI0145xWScMC/kMgWMkea0XaMgQIPbE+G0mbFoM2BQuvXE5mJkhhwSLE9cb6JMS7EQf/Zwf6sqjtqOGpnq71ElCsxeuHh3ydcIVjPPf/hScW0dq7xZeGX7ThLyZQkJ68VndlENyVQ0ElLxaoT2oT1KGeVAWdEdMuK016//zhx+b6hBnqfuvoJVTQaLNGPHR39pFcGdw+84O6KIoNolGJj0/e4PwhLYGKqyQ3Q=="
+  ],
+  "soa_serial": "2026122209",
+  "tld": "dev",
+  "v": 1
+}
